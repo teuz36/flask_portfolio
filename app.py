@@ -17,7 +17,7 @@ def about():
     about_info = {
         "title": "About Me",
         "content": (
-            "Greetings! I am Mateuz Andrei T. Caspillo, I am currently 21 years old and a 3rd-year "
+            "Greetings! I am Mateuz Andrei T. Caspillo, I am currently 22 years old and a 3rd-year "
             "student taking Bachelor of Science in Computer Science at LSPU – Los Baños. "
             "The reason why I chose Computer Science is because I want to become a developer "
             "especially in game development and interactive software. "
@@ -31,10 +31,11 @@ def about():
         ),
         "other_title": "Other Skills",
         "other": [
+            "Computer Literature",
             "Time Management",
-            "Adaptability",
-            "Hardworking",
+            "Encoding",
             "Collaboration",
+            "Editing",
         ],
         "things_love": [
             "ENLYTE Science and Technology (2022)",
@@ -45,10 +46,10 @@ def about():
         ],
         "things_fav": [
             "Gaming",
-            "Sleep",
-            "Listen to music",
-            "Watch movies",
-            "Learn new stuff"
+            "Working",
+            "Music",
+            "Movies",
+            "Learning new skills"
         ],
         "things_award": [
             "Loyalty Award (2017)",
@@ -114,13 +115,13 @@ def cv():
             {"school": "Los Baños National High School", "year": "2017 - 2021", "major": ""}
         ],
         "experiences": [
-            {"role": "Special Program for Employment of Students", "place": "Los Baños, Laguna", "year": "2022 - 2025"},
+            {"role": "Special Program for Employment of Students", "place": "Los Baños, Laguna", "year": "2022 - 2026"},
             {"role": "Work Immersion", "place": "Laguna State Polytechnic University – Los Baños Campus Guidance Office", "year": "2023"}
         ],
         "skills": {
             "Programming Languages": ["Python", "C#"],
             "Tools": ["HTML", "Figma", "Canva", "Excel"],
-            "Other Skills": ["Hardworking", "Time Management", "Adaptability", "Collaboration"]
+            "Other Skills": ["Computer Literature", "Time Management", "Encoding", "Collaboration", "Editing"]
         },
         "certifications": ["Crash Course on Python (Coursera, 2023)"],
         "languages": ["English", "Filipino"],
@@ -136,7 +137,7 @@ def cv():
 
 @app.route('/download_cv')
 def download_cv():
-    return send_from_directory('static/files', 'Mateuz - CV.pdf', as_attachment=True)
+    return send_from_directory('static/files', 'Caspillo Resume.pdf', as_attachment=True)
 
 
 @app.route('/contact', methods=['GET', 'POST'])
